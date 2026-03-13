@@ -1,0 +1,25 @@
+/* 
+Name: Ali Shhab
+Date: March 12, 2026
+Description: CSS file used to format index.html and page2.html.
+Changes background color, heading style, paragraph size,
+and adds a border to images.
+*/
+
+body {
+    background-color: lightblue;
+}
+
+h1 {
+    color: darkblue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+    font-size: 18px;
+}
+
+/* Extra formatting: adds a border around images */
+img {
+    border: 3px solid black;
+}
